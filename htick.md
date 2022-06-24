@@ -501,9 +501,7 @@ imm
 
 cfm  
 
-npd  
-
-Default is "pvt loc k/s npd".
+Default is "pvt loc k/s".
 
 This statement cannot be repeated.
 
